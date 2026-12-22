@@ -58,22 +58,21 @@ mhealth-burst-packet-loss-har/
 9. **Training**: Adam, cross-entropy, batch 64, 20 epochs (CNN) / 15 epochs (ResNet18), best epoch chosen by validation macro F1.
 10. **Evaluation**: accuracy, macro F1, balanced accuracy, macro ROC-AUC, classification reports, confusion matrices, ROC curves, Grad-CAM, error analysis, LOSO mean ± std.
 
-## 5. Results (LOSO, 10 folds, macro F1, mean ± std)
 | Setting | Interpolation + CNN | Loss-aware CNN |
 |---|---|---|
-| 0% loss (clean) | 0.878 ± 0.105 | 0.896 ± 0.064 |
-| 10% loss, burst 1 | 0.896 ± 0.091 | **0.909 ± 0.073** |
-| 10% loss, burst 5 | 0.861 ± 0.096 | **0.885 ± 0.057** |
-| 10% loss, burst 10 | 0.882 ± 0.085 | **0.890 ± 0.062** |
-| 10% loss, burst 20 | **0.900 ± 0.078** | 0.874 ± 0.088 |
+| 0% loss (clean) | 0.888 ± 0.081 | **0.908 ± 0.068** |
+| 10% loss, burst 1 | 0.884 ± 0.082 | **0.895 ± 0.074** |
+| 10% loss, burst 5 | 0.863 ± 0.121 | **0.885 ± 0.072** |
+| 10% loss, burst 10 | 0.879 ± 0.082 | 0.879 ± 0.056 |
+| 10% loss, burst 20 | 0.888 ± 0.083 | **0.897 ± 0.089** |
+
+**Test subject S10 (10% loss, burst 5):** Loss-aware CNN + Aug 0.950 macro F1 (best) · ResNet18 transfer learning 0.935 (11.18 M parameters vs 0.10 M) · Interpolation + CNN 0.925.
 
 **Key findings**
-* Both approaches stay robust at 10% burst loss (macro F1 0.86–0.91).
-* The loss-aware CNN is slightly better and **more consistent across subjects** for bursts of 1–10 samples.
-* For long bursts (20 samples) interpolation performs slightly better.
-* The differences are smaller than the between-subject variability.
-
-The transfer learning comparison, confusion matrices, learning curves and Grad-CAM maps are in `outputs/figures/` and `outputs/results/`.
+* CNNs stay robust at 10% burst loss (LOSO macro F1 0.86–0.91).
+* The loss-aware CNN is equal to or better than interpolation in every setting and more stable across subjects.
+* Data augmentation gave the best model (0.950 macro F1); ResNet18 did not beat the compact 1D CNN.
+* Differences are smaller than the between-subject variability.
 
 ## 6. How to run
 
