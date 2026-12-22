@@ -1,14 +1,14 @@
 # Robust Human Activity Recognition under Burst Packet Loss with 1D CNNs
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25541639.svg)](https://doi.org/10.5281/zenodo.25541639)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c)
 
 **Pattern Recognition course project, Phase II (Proposal & Code Implementation)**
 Authors: Hamid Ismayilov, Taylan Kara
 
-Kaggle Notebook: [link]  ·  Zenodo DOI: [10.5281/zenodo.XXXXXXX]
+Colab Notebook: [Open in Colab](https://colab.research.google.com/github/Hemid001/mhealth-burst-packet-loss-har/blob/main/notebooks/MHEALTH_Burst_Packet_Loss_Project.ipynb)   ·  Zenodo DOI: [10.5281/zenodo.25541639]
 
 ---
 
