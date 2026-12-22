@@ -1,0 +1,18 @@
+# Dataset (downloaded automatically by the notebook)
+MHEALTHDATASET/
+mhealth.zip
+data/*.log
+
+# Large model weights
+outputs/models/
+*.pt
+outputs_all.zip
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store

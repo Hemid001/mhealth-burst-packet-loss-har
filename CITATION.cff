@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Robust Human Activity Recognition under Burst Packet Loss with 1D CNNs (MHEALTH)"
+authors:
+  - family-names: "[Surname 1]"
+    given-names: "[Name 1]"
+  - family-names: "[Surname 2]"
+    given-names: "[Name 2]"
+version: 1.0.0
+date-released: 2026-12-22
+license: MIT
+repository-code: "https://github.com/[username]/mhealth-burst-packet-loss-har"
+# doi: 10.5281/zenodo.XXXXXXX   <- add after the Zenodo release
