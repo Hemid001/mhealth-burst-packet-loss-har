@@ -2,10 +2,10 @@ cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
 title: "Robust Human Activity Recognition under Burst Packet Loss with 1D CNNs (MHEALTH)"
 authors:
-  - family-names: "[Surname 1]"
-    given-names: "[Name 1]"
-  - family-names: "[Surname 2]"
-    given-names: "[Name 2]"
+  - family-names: "Ismayilov"
+    given-names: "Hamid"
+  - family-names: "Kara"
+    given-names: "Taylan"
 version: 1.0.0
 date-released: 2026-12-22
 license: MIT
