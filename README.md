@@ -6,7 +6,7 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c)
 
 **Pattern Recognition course project, Phase II (Proposal & Code Implementation)**
-Authors: [Student Name 1], [Student Name 2]
+Authors: Hamid Ismayilov, Taylan Kara
 
 Kaggle Notebook: [link]  ·  Zenodo DOI: [10.5281/zenodo.XXXXXXX]
 
