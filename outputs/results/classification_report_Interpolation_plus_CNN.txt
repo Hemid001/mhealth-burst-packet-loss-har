@@ -1,0 +1,18 @@
+                 precision    recall  f1-score   support
+
+       Standing     1.0000    1.0000    1.0000        60
+        Sitting     1.0000    1.0000    1.0000        60
+          Lying     1.0000    1.0000    1.0000        60
+        Walking     1.0000    1.0000    1.0000        60
+Climbing Stairs     1.0000    1.0000    1.0000        60
+    Waist Bends     0.5333    1.0000    0.6957        48
+  Arm Elevation     1.0000    1.0000    1.0000        54
+   Knee Bending     1.0000    0.2500    0.4000        56
+        Cycling     1.0000    1.0000    1.0000        60
+        Jogging     1.0000    1.0000    1.0000        60
+        Running     1.0000    1.0000    1.0000        60
+        Jumping     1.0000    1.0000    1.0000        19
+
+       accuracy                         0.9361       657
+      macro avg     0.9611    0.9375    0.9246       657
+   weighted avg     0.9659    0.9361    0.9266       657
